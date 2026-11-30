@@ -9,9 +9,15 @@ import SwiftUI
 
 @main
 struct nutriAiFoodApp: App {
+    @StateObject private var languageManager = LanguageManager()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ZStack {
+                AppColors.thunder.ignoresSafeArea()
+                MainTabView()
+            }
+            .environmentObject(languageManager)
         }
     }
 }

@@ -5,3 +5,17 @@
   Created by Ulugbek Umarov on 18/09/25.
   
 */
+
+"welcome_back"="NutriAI-ga xush kelibsiz";
+"email"="Electron pochta";
+"enter_email"="Electron pochtani kiriting";
+"password"="Parol";
+"enter_password"="Parolni kiriting";
+"forgot_password"="Parolni unutdingizmi?";
+"or_text"="Yoki";
+"continue_with_google"="Google orqali davom etish";
+"continue_with_apple"="Apple orqali davom etish";
+"log_in"="Kirish";
+"dont_have_account"="Akkauntingiz yo'qmi?";
+"sign_up"="Ro'yxatdan o'tish";
+"good_morning"="Xayrli tong";

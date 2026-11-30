@@ -1,0 +1,6 @@
+
+# Xcode generated files
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/

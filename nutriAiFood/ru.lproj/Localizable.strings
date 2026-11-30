@@ -5,3 +5,17 @@
   Created by Ulugbek Umarov on 18/09/25.
   
 */
+
+"welcome_back"="Добро пожаловать обратно в NutriAI";
+"email"="Электронная почта";
+"enter_email"="Введите адрес электронной почты";
+"password"="Пароль";
+"enter_password"="Введите пароль";
+"forgot_password"="Забыли пароль?";
+"or_text"="Или";
+"continue_with_google"="Продолжайте с Google";
+"continue_with_apple"="Продолжайте с Apple";
+"log_in"="Авторизоваться";
+"dont_have_account"="У вас нет учетной записи?";
+"sign_up"="Регистрация";
+"good_morning"="Доброе утро";
