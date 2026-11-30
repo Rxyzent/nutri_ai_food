@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		817BCFAD30BDE81500ADBF7C /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 817BCFAC30BDE81500ADBF7C /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		81B35C122E793D440016C88C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		817BCFAC30BDE81500ADBF7C /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		81B35C012E793D420016C88C /* nutriAiFood.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = nutriAiFood.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		81B35C112E793D440016C88C /* nutriAiFoodTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = nutriAiFoodTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		81B35C1B2E793D440016C88C /* nutriAiFoodUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = nutriAiFoodUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -88,6 +93,7 @@
 		81B35BF82E793D420016C88C = {
 			isa = PBXGroup;
 			children = (
+				817BCFAC30BDE81500ADBF7C /* .gitignore */,
 				81B35C032E793D420016C88C /* nutriAiFood */,
 				81B35C142E793D440016C88C /* nutriAiFoodTests */,
 				81B35C1E2E793D440016C88C /* nutriAiFoodUITests */,
@@ -227,6 +233,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				817BCFAD30BDE81500ADBF7C /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
